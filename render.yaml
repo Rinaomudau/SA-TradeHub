@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: satradehub
+    env: node
+    plan: free
+    buildCommand: |
+      cd backend && npm install
+      cd ../frontend && npm install && npm run build
+      cd ..
+      NODE_ENV=production node backend/src/db/seed.js
+    startCommand: node backend/src/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DB_PATH
+        value: ./backend/satradehub.db
+      - key: JWT_SECRET
+        generateValue: true        # Render auto-generates a secure random value
+      - key: FRONTEND_URL
+        value: https://satradehub.onrender.com
