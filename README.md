@@ -8,28 +8,6 @@ SA TradeHub is a full-stack marketplace concept for people across South Africa. 
 
 
 
-### Marketplace Discovery & Listings
-
-| Home & National Hero | Nearby Listings & Live Runners | Listing Detail & Delivery Options |
-| :---: | :---: | :---: |
-| ![Home Hero](docs/screenshots/01-home-hero.png) | ![Nearby Listings](docs/screenshots/02-home-listings-runners.png) | ![Listing Detail](docs/screenshots/08-listing-detail.png) |
-| Province selector, national search & category browsing | Local deals, live runner status & quick meet-up list | Item specs, seller rating & delivery mode selector |
-
-### Safety, Runners & Voucher Escrow
-
-| Voucher Escrow Checkout | Runner Network | Public Meet-up Zones |
-| :---: | :---: | :---: |
-| ![Voucher Escrow](docs/screenshots/09-listing-escrow-checkout.png) | ![Runner Network](docs/screenshots/05-runner-network.png) | ![Meet-up Zones](docs/screenshots/03-meetup-zones.png) |
-| WhatsApp/Call actions & QR-protected Voucher Escrow | Verified local runners with transparent delivery fees | Suggested public meeting spots & distance estimates |
-
-### Account, Notifications & Sign-In
-
-| Sign In & Demo Accounts | Account & Safety Hub | Notifications |
-| :---: | :---: | :---: |
-| ![Login](docs/screenshots/04-login.png) | ![Profile](docs/screenshots/06-profile.png) | ![Notifications](docs/screenshots/07-notifications.png) |
-| Mobile number login with one-tap demo profiles | Listings, digital receipts, escrow & bad-actor reporting | Live alerts for runner pickups, messages & reviews |
-
-
 
 ---
 
@@ -167,24 +145,35 @@ SA TradeHub uses a modern African technology identity: deep navy (`#10243A`), te
 
 ---
 
-## Before Public Launch
-
-This remains a starter/demo project, not a production-ready marketplace. Before going live:
-
-1. Configure a strong, private `JWT_SECRET` environment variable.
-2. Remove or replace all seeded demo accounts and passwords.
-3. Integrate a licensed payment gateway / regulated escrow provider.
-4. Use verified geolocation, live runner GPS tracking, and vetted public meet-up data.
-5. Audit rate limits, file upload storage, and CORS origins for your production domain.
 ## Screenshots
 
+### 1. Home Hero
 ![Home Hero](docs/screenshots/01-home-hero.png)
+
+### 2. Nearby Runners & Zones
 ![Nearby Runners & Zones](docs/screenshots/02-home-nearby-runners-zones.png)
+
+### 3. Safe Meetup Zones Map
 ![Safe Meetup Zones Map](docs/screenshots/03-safe-meetup-zones-map.png)
+
+### 4. Login Demo Accounts
 ![Login Demo Accounts](docs/screenshots/04-login-demo-accounts.png)
+
+### 5. Runner Network Dispatch
 ![Runner Network Dispatch](docs/screenshots/05-runner-network-dispatch.png)
+
+### 6. User Profile Trust Hub
 ![User Profile Trust Hub](docs/screenshots/06-user-profile-trust-hub.png)
+
+### 7. Notifications Activity Feed
 ![Notifications Activity Feed](docs/screenshots/07-notifications-activity-feed.png)
+
+### 8. Listing Detail & Delivery Options
 ![Listing Detail Delivery Options](docs/screenshots/08-listing-detail-delivery-options.png)
+
+### 9. Listing Escrow Checkout
 ![Listing Escrow Checkout](docs/screenshots/09-listing-escrow-checkout.png)
 ```[cite: 3]
+
+
+
