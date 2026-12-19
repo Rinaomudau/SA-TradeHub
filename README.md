@@ -176,17 +176,15 @@ This remains a starter/demo project, not a production-ready marketplace. Before 
 3. Integrate a licensed payment gateway / regulated escrow provider.
 4. Use verified geolocation, live runner GPS tracking, and vetted public meet-up data.
 5. Audit rate limits, file upload storage, and CORS origins for your production domain.
+## Screenshots
 
-### Screenshot Filename Mapping
-
-| Gallery Slot | Filename in `docs/screenshots/` | Screen Shown |
-| :--- | :--- | :--- |
-| `01-home-hero.png` | `01-home-hero.png` | Home screen hero (`South Africa trades here. Connect, discover and grow.`), location picker & categories (`2026-12-09_2.png`) |
-| `02-home-listings-runners.png` | `02-home-listings-runners.png` | Nearby listings (`Fresh baked scones`, `School shoes — size 6`), Runner Network card & meet-up suggestions (`2026-12-09 (1)_2.png`) |
-| `03-meetup-zones.png` | `03-meetup-zones.png` | Public Meet-up Suggestions (`/zones`) with illustrative zone map & V&A Waterfront public area (`2026-12-09 (2)_2.png`) |
-| `04-login.png` | `04-login.png` | Sign in screen (`/login`) with phone/password form & one-tap Demo Accounts (`2026-12-09 (3)_2.png`) |
-| `05-runner-network.png` | `05-runner-network.png` | Runner Network (`/runners`) with active runner count, delivery fees & `Hire Nearest Runner` CTA (`2026-12-09 (4)_2.png`) |
-| `06-profile.png` | `06-profile.png` | Account & Safety Hub (`/profile`) with listings, transactions, escrow balance, verification & reporting (`2026-12-09 (5)_2.png`) |
-| `07-notifications.png` | `07-notifications.png` | Notifications (`/notifications`) for runner collection, buyer messages, reviews, flash sales & verification (`2026-12-09 (6)_2.png`) |
-| `08-listing-detail.png` | `08-listing-detail.png` | Listing detail (`/listing/...`) showing `Laptop — 8GB RAM`, seller card & delivery options (`2026-12-09 (7)_2.png`) |
-| `09-listing-escrow-checkout.png` | `09-listing-escrow-checkout.png` | Lower listing checkout view with runner selection, WhatsApp/Call/Share & `Lock Voucher` escrow button (`2026-12-09 (8)_2.png`) |
+![Home Hero](docs/screenshots/01-home-hero.png)
+![Nearby Runners & Zones](docs/screenshots/02-home-nearby-runners-zones.png)
+![Safe Meetup Zones Map](docs/screenshots/03-safe-meetup-zones-map.png)
+![Login Demo Accounts](docs/screenshots/04-login-demo-accounts.png)
+![Runner Network Dispatch](docs/screenshots/05-runner-network-dispatch.png)
+![User Profile Trust Hub](docs/screenshots/06-user-profile-trust-hub.png)
+![Notifications Activity Feed](docs/screenshots/07-notifications-activity-feed.png)
+![Listing Detail Delivery Options](docs/screenshots/08-listing-detail-delivery-options.png)
+![Listing Escrow Checkout](docs/screenshots/09-listing-escrow-checkout.png)
+```[cite: 3]
